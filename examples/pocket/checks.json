@@ -1,0 +1,33 @@
+{
+  "case": "Clearance pocket",
+  "units": "mm",
+  "method": "Both STEP exports read independently with Open CASCADE. Opposing planar faces give the opening, the deck and floor planes give depth, and cylindrical surface parameters give corner radii.",
+  "before": {
+    "solid_count": 1,
+    "opening": [
+      60,
+      40
+    ],
+    "depth": 8,
+    "vertical_corner_cylinder_radii": []
+  },
+  "after": {
+    "solid_count": 1,
+    "opening": [
+      60,
+      40
+    ],
+    "depth": 8,
+    "vertical_corner_cylinder_radii": [
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "calculated": {
+    "tool_diameter": 10,
+    "tool_centre_arc_radius": 3
+  },
+  "scope": "Geometry and nominal cutter clearance. Feeds, loads and the programmed toolpath require CAM review."
+}
