@@ -1,55 +1,114 @@
+<div align="center">
+
+<img src="./assets/hero.svg" alt="DFMA CAD Expert — from design question to verified CAD" width="100%" />
+
 # DFMA CAD Expert
 
-> A course-grounded workflow for turning CAD evidence into defensible manufacturing and assembly decisions.
+### From a design question to a verified CAD deliverable
 
-[![Skill format](https://img.shields.io/badge/Codex-skill-243447)](./dfma-cad-expert/SKILL.md)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-2ea44f)](./LICENSE)
+<p>
+  A course-grounded AI skill for manufacturing, assembly, SolidWorks review, CAD optimisation, and evidence-based reporting.
+</p>
 
-## What this skill does
+<p>
+  <a href="./dfma-cad-expert/SKILL.md"><img src="https://img.shields.io/badge/Codex-Skill-243447?style=for-the-badge" alt="Codex Skill" /></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge" alt="MIT License" /></a>
+</p>
 
-General-purpose AI can explain many engineering topics, but it may not follow manufacturing and assembly design principles consistently. This skill carries its own original, paraphrased course knowledge base and supplies that missing workflow.
+</div>
 
-Give it a task brief and CAD model in the active workspace. You do not need to attach the lectures. It helps the AI:
+## The idea
 
-1. identify the actual design or assembly problem;
-2. connect the problem to the supplied course principle;
-3. inspect or automate SolidWorks checks when the environment supports them;
-4. make the smallest justified change in an isolated copy;
-5. verify the changed geometry and state exactly what the evidence proves;
-6. build a clear four-part explanation for the final report.
+General AI can discuss almost anything. This skill gives it a focused engineering way of thinking for DFMA and CAD work. It carries an original, paraphrased manufacturing knowledge base and turns every recommendation into an evidence chain.
 
-The four report questions are:
+> **brief requirement → CAD fact → manufacturing principle → change → verification → report**
+
+You provide the task and the CAD path. You do not need to attach a lecture pack for the skill to work.
+
+| You give it | It does | You get back |
+| --- | --- | --- |
+| A design brief and a SolidWorks or STEP path | Reads the model, applies the built-in DFMA knowledge, changes an isolated copy, and verifies the stated requirements | An improved CAD package, evidence images, and a report that explains every change |
+
+## Two modes
+
+| Ask for a professional answer | Ask for an engineered deliverable |
+| --- | --- |
+| Explain a defect, fit, process, assembly step, or report decision. | Inspect, optimise, verify, and package a SolidWorks project. |
+| Get a clear distinction between fact, judgement, assumption, and evidence. | Receive a working CAD copy, report, screenshots, checks, and a submission manifest. |
+
+## What it knows
+
+The built-in knowledge layer covers the decisions that repeatedly matter in manufacturing and assembly design:
+
+<table>
+<tr><td>Injection moulding</td><td>wall thickness, draft, pull direction, undercuts, core/cavity access, ribs, bosses, sink-risk junctions, snap-fit clearance</td></tr>
+<tr><td>Sheet metal</td><td>bend radius, bend relief, hole clearance, flange access, joining, weld access, flat-pattern sanity</td></tr>
+<tr><td>Casting</td><td>parting direction, draft, cores, core prints, hot spots, feeding strategy, machining allowance</td></tr>
+<tr><td>Machining</td><td>datums, setups, tool access, standard stock, internal radii, drill access, secondary operations</td></tr>
+<tr><td>Assembly and service</td><td>part count, locating before fastening, lead-ins, tool access, one-direction insertion, motion, maintenance</td></tr>
+</table>
+
+## How the CAD mode works
+
+```mermaid
+flowchart LR
+    A[Task brief + CAD path] --> B[Read-only inspection]
+    B --> C[Course-grounded diagnosis]
+    C --> D[Change plan + acceptance checks]
+    D --> E[Pack and Go work copy]
+    E --> F[SolidWorks mutation]
+    F --> G[Rebuild + measure + verify]
+    G --> H[Evidence images + report]
+    H --> I[Native package / STEP / PDF]
+```
+
+The skill preserves the supplied model, saves checkpoints, serialises CAD operations, reopens the result, and narrows its conclusion to the checks that were actually completed.
+
+## What comes out
+
+- Optimised native SolidWorks parts or assemblies in an isolated work folder
+- Pack and Go archive with resolved references
+- STEP export and round-trip check when requested
+- PDF or PPTX report with before/after SolidWorks views
+- Overview, close-up, section, exploded, and path images when the claim needs them
+- Change log, verification record, and final file manifest
+
+## Report language that holds up
+
+Every change is explained through four questions:
 
 | Original problem | DFM / DFA analysis | Modification | Reason for improvement |
 | --- | --- | --- | --- |
-| Where is the problem? | Why does the course say it matters? | What actually changed? | What became easier, and how was it checked? |
+| Where is the issue? | Which principle explains it? | What changed in CAD? | Which operation improved, and what proves it? |
 
-## CAD automation with guardrails
+The skill does not turn a rebuild into a strength claim, a single pose into full-travel clearance, or a STEP round trip into a native feature-tree guarantee.
 
-The skill can use an available SolidWorks connector, COM bridge, or explicit manual click path. It reads first, works in a Pack and Go copy, saves checkpoints, serializes operations, and reopens the saved model before final delivery. It does not claim full motion, strength, mould release, or manufacturability from a single screenshot or rebuild result.
+## Quick start
 
-Automation is optional. The design reasoning and evidence discipline still work when CAD automation is unavailable.
+Install the `dfma-cad-expert` folder into the skills directory used by your Codex setup. Then ask for a review or an implementation using a real CAD path:
 
-## Why course materials stay private
-
-The repository contains an original workflow, checklists, and scripts. It does not contain instructor slides, assignment PDFs, official answer models, private Learning Mall links, student submissions, or copied course text. During a private case, the user can provide those materials locally, and the skill uses them as evidence without bundling them into this repository.
-
-## Private course-pack mode
-
-For a personal Codex setup, you may point `DFMA_COURSE_PACK` at a local directory containing course downloads. The skill already works without that directory. The private pack only adds local evidence, examples, and rubric details for that installation. The directory and its generated index must stay outside this public repository.
-
-Create an inventory when the directory changes:
-
-```powershell
-python .\dfma-cad-expert\scripts\index_course_pack.py `
-  '.\private-course-pack' `
-  --output '.\private-course-pack-index.json'
+```text
+Review D:\\Projects\\pump\\assembly.SLDASM using DFMA principles.
+Keep the source untouched. If the change is justified, create a Pack and Go copy,
+optimise the model, verify the relevant interfaces, and return the CAD package and PDF report.
 ```
 
-The inventory stores filenames, categories, sizes, and hashes. It does not copy or publish the course content.
+Create an isolated case folder when you need one:
 
-## Layout
+```powershell
+python .\dfma-cad-expert\scripts\prepare_case.py assignment-01 --root .\cases
+```
+
+## CAD runtime
+
+Question answering works with the skill alone. Actual CAD mutation requires SolidWorks plus a usable COM, MCP, or desktop automation bridge in the target environment. The skill detects that boundary and gives an explicit manual path when automation is unavailable.
+
+## Private course material
+
+The public repository contains original workflow and paraphrased knowledge only. It does not contain instructor slides, assignment PDFs, answer models, private links, student submissions, or CAD files. A personal installation may point `DFMA_COURSE_PACK` to a local course directory for additional evidence. That directory remains outside this repository.
+
+## Repository layout
 
 ```text
 dfma-cad-expert/
@@ -58,22 +117,13 @@ dfma-cad-expert/
 │  ├─ agents/openai.yaml
 │  ├─ references/
 │  └─ scripts/
+├─ assets/hero.svg
 ├─ README.md
 ├─ LICENSE
 └─ .gitignore
 ```
 
-## Use it in Codex
-
-Copy the `dfma-cad-expert` folder into the skills directory used by your Codex setup, or point your environment at this repository. Then provide the task brief and the local CAD files for the current case.
-
-For a new isolated case:
-
-```powershell
-python .\dfma-cad-expert\scripts\prepare_case.py assignment-01 --root .\cases
-```
-
-Before publishing a fork:
+Before publishing a fork, run the public-content check:
 
 ```powershell
 python .\dfma-cad-expert\scripts\check_public_payload.py .
