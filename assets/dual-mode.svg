@@ -1,0 +1,54 @@
+<svg width="1400" height="300" viewBox="0 0 1400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4FAFF"/>
+      <stop offset="1" stop-color="#F7F2FF"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="80" y1="60" x2="300" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="480" y1="60" x2="710" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#C026D3"/>
+    </linearGradient>
+    <linearGradient id="green" x1="875" y1="60" x2="1105" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#059669"/>
+      <stop offset="1" stop-color="#16A34A"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1398" height="298" rx="26" fill="url(#panel)" stroke="#D9E5F2" stroke-width="2"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="42" y="42" width="300" height="210" rx="22" fill="white" stroke="#CFE8FF" stroke-width="2"/>
+    <circle cx="93" cy="94" r="28" fill="url(#blue)"/>
+    <path d="M78 86H108C112 86 115 89 115 93V103C115 107 112 110 108 110H96L87 117V110H85C81 110 78 107 78 103V86Z" fill="white"/>
+    <text x="78" y="161" font-size="17" font-weight="700" fill="#102A43">01  ASK</text>
+    <text x="78" y="190" font-size="19" font-weight="700" fill="#102A43">Understand the issue</text>
+    <text x="78" y="218" font-size="15" fill="#52667A">Question • diagnose • explain</text>
+
+    <path d="M359 147H420" stroke="#8EA8BF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M410 137L424 147L410 157" stroke="#8EA8BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="438" y="42" width="300" height="210" rx="22" fill="white" stroke="#E2D4FF" stroke-width="2"/>
+    <circle cx="489" cy="94" r="28" fill="url(#purple)"/>
+    <path d="M476 104L483 84L497 101L505 83L513 104H476Z" fill="white"/>
+    <text x="474" y="161" font-size="17" font-weight="700" fill="#102A43">02  BUILD</text>
+    <text x="474" y="190" font-size="19" font-weight="700" fill="#102A43">Change the CAD</text>
+    <text x="474" y="218" font-size="15" fill="#52667A">Copy • edit • rebuild</text>
+
+    <path d="M755 147H816" stroke="#8EA8BF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M806 137L820 147L806 157" stroke="#8EA8BF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="834" y="42" width="300" height="210" rx="22" fill="white" stroke="#C9F2DF" stroke-width="2"/>
+    <circle cx="885" cy="94" r="28" fill="url(#green)"/>
+    <path d="M871 94L881 104L900 83" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="870" y="161" font-size="17" font-weight="700" fill="#102A43">03  PROVE</text>
+    <text x="870" y="190" font-size="19" font-weight="700" fill="#102A43">Verify and deliver</text>
+    <text x="870" y="218" font-size="15" fill="#52667A">Check • capture • report</text>
+
+    <rect x="1191" y="85" width="150" height="124" rx="18" fill="#102A43"/>
+    <text x="1266" y="120" text-anchor="middle" font-size="15" font-weight="700" fill="#78E9FF">OUTPUT</text>
+    <text x="1266" y="151" text-anchor="middle" font-size="17" font-weight="700" fill="white">CAD + PDF</text>
+    <text x="1266" y="178" text-anchor="middle" font-size="14" fill="#C7D8E8">evidence included</text>
+  </g>
+</svg>
