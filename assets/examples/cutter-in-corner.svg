@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="title desc">
+<title id="title">Why a round cutter leaves material in a square pocket</title>
+<desc id="desc">Plan detail. On the left a five millimetre cutter radius leaves stock at the sharp corner. On the right the tool centre follows a three millimetre radius around an eight millimetre wall.</desc>
+<rect width="960" height="230" rx="10" fill="#f7f8f5"/>
+<g transform="translate(30 32)">
+<path d="M12 16H173V54H54V174H12Z" fill="#ced4d2"/><path d="M54 174V54H173" fill="none" stroke="#213d44" stroke-width="3"/>
+<path d="M54 54H89A35 35 0 0 0 54 89Z" fill="#d15c39"/>
+<circle cx="89" cy="89" r="35" fill="#daede8" stroke="#197263" stroke-width="2"/>
+<circle cx="89" cy="89" r="3" fill="#197263"/>
+<path d="M59 59L110 12H162" stroke="#b85231" fill="none" stroke-width="2"/>
+</g>
+<g font-family="Arial, sans-serif" fill="#213d44"><text x="212" y="88" font-size="24" font-weight="bold">Sharp corner</text><text x="212" y="122" font-size="19">Stock remains here</text><text x="212" y="150" font-size="17" fill="#197263">Ø10 cutter · R5</text></g>
+<path d="M465 32V198" stroke="#cbd2ce"/>
+<g transform="translate(472 32)">
+<path d="M12 16H195V54H110A56 56 0 0 0 54 110V174H12Z" fill="#ced4d2"/>
+<path d="M54 174V110A56 56 0 0 1 110 54H195" fill="none" stroke="#213d44" stroke-width="3"/>
+<circle cx="110" cy="89" r="35" fill="#daede8" stroke="#197263" stroke-width="2"/>
+<path d="M89 173V110A21 21 0 0 1 110 89H194" fill="none" stroke="#197263" stroke-width="3" stroke-dasharray="5 4"/>
+<circle cx="110" cy="89" r="3" fill="#197263"/>
+</g><g font-family="Arial, sans-serif" fill="#213d44"><text x="691" y="88" font-size="24" font-weight="bold">R8 pocket wall</text><text x="691" y="122" font-size="19">Tool-centre arc</text><text x="691" y="150" font-size="17" fill="#197263">R8 − R5 = R3</text></g></svg>
