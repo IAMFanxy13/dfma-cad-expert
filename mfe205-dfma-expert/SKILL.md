@@ -1,11 +1,11 @@
 ---
 name: mfe205-dfma-expert
-description: Use when a user asks for course-grounded manufacturing, DFMA, SolidWorks CAD review, redesign, verification, or report writing in an MFE205-style project. Apply the supplied brief, rubric, and course materials before generic engineering guidance.
+description: Use when a user asks an AI to answer MFE205-style manufacturing and DFMA questions or to redesign SolidWorks CAD and return a verified model plus report. The skill carries its own course-grounded knowledge base, so the user does not need to provide lectures.
 ---
 
 # MFE205 DFMA Expert
 
-This skill turns a general AI into a course-grounded DFMA reviewer for manufacturing-process and assembly-design projects. It is designed to work with private course files supplied at run time. The public skill contains the reasoning workflow and reusable checklists, never the instructor's slides, assignment files, answer models, private URLs, student submissions, or credentials.
+This skill turns a general AI into a course-grounded DFMA specialist for manufacturing-process and assembly-design projects. It carries an original, paraphrased MFE205 knowledge base. The user supplies a task brief and CAD files, not the lectures. Local course files may refine a private installation, but they are optional runtime evidence.
 
 ## Two operating modes
 
@@ -31,18 +31,19 @@ Use the evidence chain for every recommendation:
 
 Keep observed facts, engineering judgements, assumptions, and unverified claims visibly separate. If a dimension, feature, motion, or manufacturing conclusion cannot be checked, say so and give the smallest useful next check.
 
-## Course-grounded source order
+## Built-in course knowledge and source order
 
-At the start of a case, locate and read only the materials relevant to that task.
+Read [references/mfe205-knowledge-base.md](references/mfe205-knowledge-base.md) whenever this skill is active. It is the built-in course knowledge layer and is the default basis for explanations and design decisions.
 
-For a configured local deployment, first check the private course-pack location named by the `MFE205_COURSE_PACK` environment variable or by a local configuration supplied by the user. This directory may contain the user's Learning Mall downloads and a generated inventory. It is runtime input, not part of this public repository. If no private course pack is available, ask for the relevant sources before making course-specific claims.
+Use the following evidence order when a case includes additional sources:
 
 1. Live task brief and supplied CAD.
 2. Task-specific marking rubric.
-3. Supplied lectures, lab exercises, and official examples.
-4. General engineering references and software defaults.
+3. This built-in knowledge base.
+4. Optional private course material available through `MFE205_COURSE_PACK`.
+5. General engineering references and software defaults.
 
-Record the source filename and page or slide when using a course principle. Do not invent page numbers. When sources disagree, report the conflict and follow the higher-priority source.
+When a private source is used, record its filename and page or slide. Do not invent page numbers. When sources disagree, report the conflict and follow the higher-priority source.
 
 ## Choose the manufacturing lens
 
@@ -106,14 +107,14 @@ Use wording such as “measured”, “checked at the listed poses”, “nomina
 
 The public repository may contain original instructions, schemas, scripts, synthetic sample geometry, and screenshots created for the repository. It must not contain course slides, assignment PDFs, official answer files, instructor wording copied at length, private Learning Mall links, SolidWorks models from the course, student IDs, submission packages, or local absolute paths. Use `scripts/check_public_payload.py` before publishing.
 
-For private course material, ask the user to provide the files in the active session or point to a local path. Use them as evidence for that case without copying them into the skill repository.
+The user does not need to provide course material for the two core functions. A private local course pack can refine the built-in knowledge for one installation, but it must remain outside the public repository.
 
 ## Supporting references
 
 - Read [references/case-workflow.md](references/case-workflow.md) for the end-to-end case checklist.
 - Read [references/cad-evidence.md](references/cad-evidence.md) when native SolidWorks or STEP verification is needed.
 - Read [references/reporting.md](references/reporting.md) when creating a comparison table, annotated screenshots, or an English report.
-- Read [references/course-pack-ingestion.md](references/course-pack-ingestion.md) when the user supplies private lectures, rubrics, lab files, or task-specific examples.
+- Read [references/course-pack-ingestion.md](references/course-pack-ingestion.md) only when a private installation has additional course files that need to be indexed or reconciled.
 - Read [references/automation-contract.md](references/automation-contract.md) when the user asks the AI to carry out CAD changes or package a native submission.
 - Run `scripts/prepare_case.py` to create an isolated case workspace.
 - Run `scripts/index_course_pack.py` once for a private local course directory when an inventory is useful. The generated index contains metadata and hashes, not copied course content.

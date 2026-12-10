@@ -8,9 +8,9 @@
 
 ## What this skill does
 
-General-purpose AI can explain many engineering topics, but it may not follow the knowledge and marking logic of one manufacturing course consistently. This skill supplies that missing workflow.
+General-purpose AI can explain many engineering topics, but it may not follow the knowledge and marking logic of one manufacturing course consistently. This skill carries its own original, paraphrased MFE205 knowledge base and supplies that missing workflow.
 
-Give it a task brief, rubric, course notes, and a CAD model in the active workspace. It helps the AI:
+Give it a task brief and CAD model in the active workspace. You do not need to attach the lectures. It helps the AI:
 
 1. identify the actual design or assembly problem;
 2. connect the problem to the supplied course principle;
@@ -37,7 +37,7 @@ The repository contains an original workflow, checklists, and scripts. It does n
 
 ## Private course-pack mode
 
-For a personal Codex setup, point `MFE205_COURSE_PACK` at a local directory containing the course downloads. The skill can then discover the relevant lecture, rubric, lab, and CAD files in later conversations without asking you to attach them again. The directory and its generated index must stay outside this public repository.
+For a personal Codex setup, you may point `MFE205_COURSE_PACK` at a local directory containing the course downloads. The skill already works without that directory. The private pack only adds local evidence, examples, and rubric details for that installation. The directory and its generated index must stay outside this public repository.
 
 Create an inventory when the directory changes:
 
