@@ -72,6 +72,8 @@ The workflow has also been run end-to-end on a small synthetic SolidWorks part. 
 
 This is a **smoke test of the automation contract**, not a claim that one toy block represents every engineering problem. Real projects still need a brief-specific diagnosis, interface checks, and human review of the evidence.
 
+➡️ Full run record: [`examples/solidworks-smoke-test.md`](./examples/solidworks-smoke-test.md)
+
 ## 🧰 What it knows
 
 The built-in knowledge layer covers the decisions that repeatedly matter in manufacturing and assembly design:
