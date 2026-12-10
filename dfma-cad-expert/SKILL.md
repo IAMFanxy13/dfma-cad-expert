@@ -1,11 +1,11 @@
 ---
-name: mfe205-dfma-expert
-description: Use when a user asks an AI to answer MFE205-style manufacturing and DFMA questions or to redesign SolidWorks CAD and return a verified model plus report. The skill carries its own course-grounded knowledge base, so the user does not need to provide lectures.
+name: dfma-cad-expert
+description: Use when a user asks an AI to answer manufacturing and DFMA questions or to redesign SolidWorks CAD and return a verified model plus report. The skill carries its own course-grounded knowledge base, so the user does not need to provide lectures.
 ---
 
-# MFE205 DFMA Expert
+# DFMA CAD Expert
 
-This skill turns a general AI into a course-grounded DFMA specialist for manufacturing-process and assembly-design projects. It carries an original, paraphrased MFE205 knowledge base. The user supplies a task brief and CAD files, not the lectures. Local course files may refine a private installation, but they are optional runtime evidence.
+This skill turns a general AI into a course-grounded DFMA specialist for manufacturing-process and assembly-design projects. It carries an original, paraphrased course knowledge base. The user supplies a task brief and CAD files, not the lectures. Local course files may refine a private installation, but they are optional runtime evidence.
 
 ## Two operating modes
 
@@ -33,14 +33,14 @@ Keep observed facts, engineering judgements, assumptions, and unverified claims 
 
 ## Built-in course knowledge and source order
 
-Read [references/mfe205-knowledge-base.md](references/mfe205-knowledge-base.md) whenever this skill is active. It is the built-in course knowledge layer and is the default basis for explanations and design decisions.
+Read [references/course-knowledge-base.md](references/course-knowledge-base.md) whenever this skill is active. It is the built-in course knowledge layer and is the default basis for explanations and design decisions.
 
 Use the following evidence order when a case includes additional sources:
 
 1. Live task brief and supplied CAD.
 2. Task-specific marking rubric.
 3. This built-in knowledge base.
-4. Optional private course material available through `MFE205_COURSE_PACK`.
+4. Optional private course material available through `DFMA_COURSE_PACK`.
 5. General engineering references and software defaults.
 
 When a private source is used, record its filename and page or slide. Do not invent page numbers. When sources disagree, report the conflict and follow the higher-priority source.
@@ -92,7 +92,7 @@ Prefer a small number of high-value changes. Coordinate dependent changes such a
 
 ## Report structure
 
-Use the four-part structure expected by many MFE205 submissions:
+Use the four-part structure expected by many DFMA design submissions:
 
 1. **Original problem** — point to the exact part, feature, interface, or assembly operation.
 2. **DFM / DFA analysis** — connect the problem to the supplied course principle and manufacturing or assembly consequence.

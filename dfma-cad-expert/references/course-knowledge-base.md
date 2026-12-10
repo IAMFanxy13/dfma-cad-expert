@@ -1,6 +1,6 @@
-# Built-in MFE205 knowledge base
+# Built-in course knowledge base
 
-This is an original, concise paraphrase of the design knowledge needed for MFE205-style IPP work. It is a decision aid, not a copy of any lecture or answer file.
+This is an original, concise paraphrase of manufacturing and assembly design knowledge used in course-style DFMA projects. It is a decision aid, not a copy of any lecture or answer file.
 
 ## Core DFMA reasoning
 

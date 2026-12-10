@@ -1,14 +1,14 @@
-# MFE205 DFMA Expert
+# DFMA CAD Expert
 
 > A course-grounded workflow for turning CAD evidence into defensible manufacturing and assembly decisions.
 
-[![Skill format](https://img.shields.io/badge/Codex-skill-243447)](./mfe205-dfma-expert/SKILL.md)
+[![Skill format](https://img.shields.io/badge/Codex-skill-243447)](./dfma-cad-expert/SKILL.md)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-2ea44f)](./LICENSE)
 
 ## What this skill does
 
-General-purpose AI can explain many engineering topics, but it may not follow the knowledge and marking logic of one manufacturing course consistently. This skill carries its own original, paraphrased MFE205 knowledge base and supplies that missing workflow.
+General-purpose AI can explain many engineering topics, but it may not follow manufacturing and assembly design principles consistently. This skill carries its own original, paraphrased course knowledge base and supplies that missing workflow.
 
 Give it a task brief and CAD model in the active workspace. You do not need to attach the lectures. It helps the AI:
 
@@ -37,12 +37,12 @@ The repository contains an original workflow, checklists, and scripts. It does n
 
 ## Private course-pack mode
 
-For a personal Codex setup, you may point `MFE205_COURSE_PACK` at a local directory containing the course downloads. The skill already works without that directory. The private pack only adds local evidence, examples, and rubric details for that installation. The directory and its generated index must stay outside this public repository.
+For a personal Codex setup, you may point `DFMA_COURSE_PACK` at a local directory containing course downloads. The skill already works without that directory. The private pack only adds local evidence, examples, and rubric details for that installation. The directory and its generated index must stay outside this public repository.
 
 Create an inventory when the directory changes:
 
 ```powershell
-python .\mfe205-dfma-expert\scripts\index_course_pack.py `
+python .\dfma-cad-expert\scripts\index_course_pack.py `
   '.\private-course-pack' `
   --output '.\private-course-pack-index.json'
 ```
@@ -52,8 +52,8 @@ The inventory stores filenames, categories, sizes, and hashes. It does not copy 
 ## Layout
 
 ```text
-mfe205-dfma-expert-skill/
-├─ mfe205-dfma-expert/
+dfma-cad-expert/
+├─ dfma-cad-expert/
 │  ├─ SKILL.md
 │  ├─ agents/openai.yaml
 │  ├─ references/
@@ -65,18 +65,18 @@ mfe205-dfma-expert-skill/
 
 ## Use it in Codex
 
-Copy the `mfe205-dfma-expert` folder into the skills directory used by your Codex setup, or point your environment at this repository. Then provide the task brief and the local course/CAD files for the current case.
+Copy the `dfma-cad-expert` folder into the skills directory used by your Codex setup, or point your environment at this repository. Then provide the task brief and the local CAD files for the current case.
 
 For a new isolated case:
 
 ```powershell
-python .\mfe205-dfma-expert\scripts\prepare_case.py assignment-01 --root .\cases
+python .\dfma-cad-expert\scripts\prepare_case.py assignment-01 --root .\cases
 ```
 
 Before publishing a fork:
 
 ```powershell
-python .\mfe205-dfma-expert\scripts\check_public_payload.py .
+python .\dfma-cad-expert\scripts\check_public_payload.py .
 ```
 
 ## License

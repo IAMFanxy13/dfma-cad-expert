@@ -1,4 +1,4 @@
 interface:
-  display_name: "MFE205 DFMA Expert"
+  display_name: "DFMA CAD Expert"
   short_description: "Course-grounded DFMA and CAD review"
   default_prompt: "Review this manufacturing design using the task brief, rubric, supplied course materials, and CAD evidence. Separate facts from assumptions, propose only justified changes, verify them, and explain the result in a four-part report."
