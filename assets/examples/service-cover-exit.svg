@@ -1,0 +1,22 @@
+<svg width="1100" height="320" viewBox="0 0 1100 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="320" rx="24" fill="#F6F5FF" stroke="#E0DDF7" stroke-width="2"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="40" y="48" font-size="22" font-weight="700" fill="#102A43">🧰 Serviceable cover</text>
+    <text x="40" y="78" font-size="15" fill="#615C82">A synthetic example of release order and exit direction</text>
+    <line x1="540" y1="34" x2="540" y2="286" stroke="#E0DDF7" stroke-width="2"/>
+    <text x="86" y="120" font-size="16" font-weight="700" fill="#625B91">BEFORE</text>
+    <rect x="86" y="145" width="350" height="105" rx="12" fill="#A8B8C7" stroke="#334E68" stroke-width="3"/>
+    <circle cx="150" cy="198" r="11" fill="#64748B"/><circle cx="235" cy="198" r="11" fill="#64748B"/><circle cx="320" cy="198" r="11" fill="#64748B"/><circle cx="405" cy="198" r="11" fill="#64748B"/>
+    <text x="86" y="280" font-size="15" fill="#615C82">All fasteners must be fully removed</text>
+    <path d="M474 198H608" stroke="#8EA8BF" stroke-width="5" stroke-linecap="round"/>
+    <path d="M595 184L614 198L595 212" stroke="#8EA8BF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="632" y="120" font-size="16" font-weight="700" fill="#625B91">AFTER</text>
+    <rect x="632" y="145" width="350" height="105" rx="12" fill="#A8B8C7" stroke="#334E68" stroke-width="3"/>
+    <circle cx="696" cy="198" r="11" fill="#EF4444"/><circle cx="781" cy="198" r="11" fill="#F59E0B"/><circle cx="866" cy="198" r="11" fill="#F59E0B"/><circle cx="951" cy="198" r="11" fill="#F59E0B"/>
+    <path d="M955 270H700" stroke="#7C3AED" stroke-width="6" stroke-linecap="round"/>
+    <path d="M714 258L696 270L714 282" stroke="#7C3AED" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="632" y="280" font-size="15" fill="#615C82">🔴 remove 1 · 🟠 loosen 3 · ← exit 100 mm</text>
+    <rect x="841" y="98" width="133" height="30" rx="15" fill="#EDE9FE"/>
+    <text x="907" y="119" text-anchor="middle" font-size="14" font-weight="700" fill="#6D28D9">✅ clear path</text>
+  </g>
+</svg>
