@@ -1,0 +1,42 @@
+<svg width="1400" height="360" viewBox="0 0 1400 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1728"/>
+      <stop offset="0.55" stop-color="#102A43"/>
+      <stop offset="1" stop-color="#28164B"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="210" y1="72" x2="1220" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55E6FF"/>
+      <stop offset="1" stop-color="#B993FF"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="360" rx="28" fill="url(#bg)"/>
+  <path d="M0 300C250 230 360 330 610 274C820 227 1034 79 1400 127" stroke="#FFFFFF" stroke-opacity=".06" stroke-width="2"/>
+  <path d="M0 325C252 255 380 351 628 295C860 242 1080 100 1400 150" stroke="#FFFFFF" stroke-opacity=".04" stroke-width="2"/>
+  <g opacity=".32" stroke="#6EE7F9" stroke-width="1">
+    <path d="M860 0V360M940 0V360M1020 0V360M1100 0V360M1180 0V360M1260 0V360"/>
+    <path d="M800 60H1400M800 120H1400M800 180H1400M800 240H1400M800 300H1400"/>
+  </g>
+  <g filter="url(#glow)" stroke="url(#edge)" stroke-width="5" stroke-linejoin="round">
+    <path d="M869 78L1080 78L1194 143L983 143L869 78Z" fill="#5DE8FF" fill-opacity=".11"/>
+    <path d="M869 78V226L983 291V143" fill="#5DE8FF" fill-opacity=".07"/>
+    <path d="M983 143L1194 143V226L983 291V143Z" fill="#B993FF" fill-opacity=".09"/>
+    <path d="M925 129L1010 129L1056 155L971 155L925 129Z"/>
+    <path d="M971 155V216L1056 174V155"/>
+    <circle cx="1078" cy="223" r="25" fill="#0B1728"/>
+    <path d="M1066 223H1090M1078 211V235" stroke-width="4"/>
+  </g>
+  <g fill="#E7F7FF">
+    <text x="92" y="132" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" letter-spacing="5" fill="#78E9FF">DESIGN • MANUFACTURE • ASSEMBLE</text>
+    <text x="88" y="205" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="60" font-weight="700">DFMA CAD</text>
+    <text x="88" y="270" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="60" font-weight="700" fill="#A995FF">EXPERT</text>
+    <text x="92" y="312" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" fill="#B9CBE0">Course-grounded reasoning for real CAD work</text>
+  </g>
+  <g fill="#55E6FF">
+    <circle cx="86" cy="67" r="5"/><circle cx="108" cy="67" r="5"/><circle cx="130" cy="67" r="5"/>
+  </g>
+</svg>
