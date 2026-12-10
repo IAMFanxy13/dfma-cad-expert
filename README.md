@@ -35,6 +35,20 @@ Automation is optional. The design reasoning and evidence discipline still work 
 
 The repository contains an original workflow, checklists, and scripts. It does not contain instructor slides, assignment PDFs, official answer models, private Learning Mall links, student submissions, or copied course text. During a private case, the user can provide those materials locally, and the skill uses them as evidence without bundling them into this repository.
 
+## Private course-pack mode
+
+For a personal Codex setup, point `MFE205_COURSE_PACK` at a local directory containing the course downloads. The skill can then discover the relevant lecture, rubric, lab, and CAD files in later conversations without asking you to attach them again. The directory and its generated index must stay outside this public repository.
+
+Create an inventory when the directory changes:
+
+```powershell
+python .\mfe205-dfma-expert\scripts\index_course_pack.py `
+  '.\private-course-pack' `
+  --output '.\private-course-pack-index.json'
+```
+
+The inventory stores filenames, categories, sizes, and hashes. It does not copy or publish the course content.
+
 ## Layout
 
 ```text

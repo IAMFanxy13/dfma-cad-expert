@@ -35,6 +35,8 @@ Keep observed facts, engineering judgements, assumptions, and unverified claims 
 
 At the start of a case, locate and read only the materials relevant to that task.
 
+For a configured local deployment, first check the private course-pack location named by the `MFE205_COURSE_PACK` environment variable or by a local configuration supplied by the user. This directory may contain the user's Learning Mall downloads and a generated inventory. It is runtime input, not part of this public repository. If no private course pack is available, ask for the relevant sources before making course-specific claims.
+
 1. Live task brief and supplied CAD.
 2. Task-specific marking rubric.
 3. Supplied lectures, lab exercises, and official examples.
@@ -114,4 +116,5 @@ For private course material, ask the user to provide the files in the active ses
 - Read [references/course-pack-ingestion.md](references/course-pack-ingestion.md) when the user supplies private lectures, rubrics, lab files, or task-specific examples.
 - Read [references/automation-contract.md](references/automation-contract.md) when the user asks the AI to carry out CAD changes or package a native submission.
 - Run `scripts/prepare_case.py` to create an isolated case workspace.
+- Run `scripts/index_course_pack.py` once for a private local course directory when an inventory is useful. The generated index contains metadata and hashes, not copied course content.
 - Run `scripts/check_public_payload.py` before a public release.
