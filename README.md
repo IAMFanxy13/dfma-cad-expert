@@ -1,78 +1,83 @@
-# DFMA CAD Expert
+![DFMA CAD Expert. Can a round cutter make this pocket? SolidWorks views show the same part before and after four inside corners are rounded.](assets/examples/pocket-cover.png)
 
-> 💬 **You** · “I have a Ø10 mm end mill. Can I cut this pocket as drawn?”
+**DFMA CAD Expert** gives your AI manufacturing and assembly design guidance. Ask about a feature in chat, or connect SolidWorks to edit a working copy and get the model, measurements and illustrated report back.
 
-![Original SolidWorks pocket with a sharp inside corner beside the revised part with an R8 corner.](assets/examples/pocket-comparison.png)
+**[📥 Try the original part](https://github.com/IAMFanxy13/dfma-cad-expert/releases/download/pocket-demo-1/before.SLDPRT)**　·　**[📄 Open the sample report](examples/pocket/pocket-review.pdf)**　·　**[🚀 Install the skill](#install)**
 
-| 📥 You supply | 🛠️ The agent edits | 📦 You receive |
-| --- | --- | --- |
-| [`before.SLDPRT`](https://github.com/IAMFanxy13/dfma-cad-expert/releases/download/pocket-demo-1/before.SLDPRT) + the features to preserve | Four inside corners in a working copy | [Editable part](https://github.com/IAMFanxy13/dfma-cad-expert/releases/download/pocket-demo-1/after.SLDPRT) · [STEP](https://github.com/IAMFanxy13/dfma-cad-expert/releases/download/pocket-demo-1/after.step) · [PDF review](examples/pocket/pocket-review.pdf) |
+## 💬 Can I cut the pocket as drawn?
 
-Follow this example conversation or download the original part and try the prompts yourself. The files and measurements come from a SolidWorks 2025 run.
+> **You**　“I have a Ø10 mm end mill. Can it reach those corners?”<br>
+> **Agent**　“It fits between the walls, but its 5 mm radius leaves stock in a sharp corner. Does a square insert need to fit?”<br>
+> **You**　“It’s a clearance recess. We can leave material in the corners.”
 
-### 💬 1 · Ask an engineering question
+![Cutter detail in plan. A round cutter leaves stock at a sharp corner. At an R8 wall its centre can follow an R3 arc.](assets/examples/cutter-in-corner.svg)
 
-**Agent** · “The cutter fits between the walls. Where two walls meet, its 5 mm radius leaves material in the corner. Does a square insert need to sit there?”
+**Decision**　Use R8 on the four vertical corners. With this cutter, the centre can follow a **3 mm arc** around each one. A square insert would call for a different fit check.
 
-**You** · “It’s a clearance recess. The corners can keep some material.”
+## 🛠️ Make the edit in SolidWorks
 
-![Plan detail. A round cutter leaves material at a sharp corner. Along an R8 wall its centre follows an R3 arc.](assets/examples/cutter-in-corner.svg)
+Download the original part above and give your agent this prompt.
 
-**Agent** · “Then R8 works for this example. Subtract the cutter’s 5 mm radius from the wall’s 8 mm radius and its centre has a 3 mm arc to follow.”
+```text
+Open before.SLDPRT and work on a copy.
+Keep the pocket opening 60 × 40 mm and the depth 8 mm.
+Round the four vertical inside edges to R8 and rebuild.
+Return the editable part, a STEP export and a one-page illustrated review.
+```
 
-### 📂 2 · Hand over the model and brief
+| 📐 What we checked in the STEP files | Original | Revised |
+| --- | ---: | ---: |
+| Opening between straight walls | 60 × 40 mm | 60 × 40 mm |
+| Depth from top face to floor | 8 mm | 8 mm |
+| Vertical pocket corners | Sharp | 4 × R8 |
+| Solid bodies | 1 | 1 |
 
-**You** · “Open `before.SLDPRT`. Keep the opening 60 × 40 mm and the floor 8 mm deep. Show me which edges you would change.”
+[🔍 Inspect the SolidWorks top view](assets/examples/pocket-plan.png) · [Read the measurement record](examples/pocket/checks.json)
 
-**Agent** · “The four vertical edges where the pocket walls meet. Rounding the edges around the floor would change a different surface.”
+## 📦 What comes back
 
-With your own part, give the agent a local file path. It can inspect features, sketches, dimensions, bodies and configurations. Include any required interfaces or acceptance criteria in the brief. The skill supplies the [manufacturing knowledge](dfma-cad-expert/references/course-knowledge-base.md).
+[![Actual one-page review of the clearance pocket. Click to open the PDF.](assets/examples/pocket-report.png)](examples/pocket/pocket-review.pdf)
 
-### 🛠️ 3 · Make the edit and check the saved geometry
-
-**You** · “Go ahead in a copy. Send me the editable part and a STEP that I can open in another CAD system.”
-
-| 🧩 **SolidWorks edit** | 📏 **STEP readback** |
+| Download | What you can do with it |
 | --- | --- |
-| [![Top view of the revised pocket showing the four inside fillets](assets/examples/pocket-plan.png)](assets/examples/pocket-plan.png) | Both exports contain **one solid**. The opening measures **60 × 40 mm** and the depth **8 mm** in each. The revised export contains **four cylindrical faces of radius 8 mm**. |
-| [Open the revised feature tree · SLDPRT](https://github.com/IAMFanxy13/dfma-cad-expert/releases/download/pocket-demo-1/after.SLDPRT) | [Download the exchange geometry · STEP](https://github.com/IAMFanxy13/dfma-cad-expert/releases/download/pocket-demo-1/after.step) |
+| 🧩 [`after.SLDPRT`](https://github.com/IAMFanxy13/dfma-cad-expert/releases/download/pocket-demo-1/after.SLDPRT) | Open the revised feature tree in SolidWorks 2025. |
+| ↗️ [`after.step`](https://github.com/IAMFanxy13/dfma-cad-expert/releases/download/pocket-demo-1/after.step) | Inspect the revised solid in another CAD system. |
+| 📝 [`pocket-review.pdf`](examples/pocket/pocket-review.pdf) | See the marked-up edit, cutter calculation and dimensions on one page. |
 
-### 📝 4 · Ask for a report you can hand to the shop
+The two parts were rebuilt and exported in SolidWorks 2025. The dimensions above come from reading back both STEP files. Feeds, cutting loads and the programmed toolpath belong to the CAM setup.
 
-**You** · “Write a one-page review. Circle the changed corner, explain why the cutter fits and show what you measured.”
-
-[![One-page report. The upper half compares SolidWorks views. Below, the cutter calculation sits beside the three STEP checks.](assets/examples/pocket-report.png)](examples/pocket/pocket-review.pdf)
-
-**Agent** · “The PDF shows the original corner, the R8 edit and the dimensions from the STEP files. The R3 tool-centre arc is calculated. Cutting loads and feeds still need a CAM setup.”
-
-[📄 Read the report](examples/pocket/pocket-review.pdf) · [🔎 Inspect the measurement record](examples/pocket/checks.json) · [📦 Get all four example files](https://github.com/IAMFanxy13/dfma-cad-expert/releases/tag/pocket-demo-1)
-
-### 🔀 Where the same conversation can go next
-
-These are follow-up prompts for a different brief or a larger assembly. Give the agent the corresponding model to run the checks.
-
-| Ask about this part in a new context | What to ask the agent to inspect or deliver |
-| --- | --- |
-| 📐 “A square insert now fits inside. What must change?” | Inspect the mating corners, datums, tolerances, stock and cutter access. Compare ways to clear the insert while preserving its locating faces. |
-| 🧩 “How does this plate go into the machine?” | Trace components, mates and fasteners. Identify opportunities to combine fixed parts, locate before tightening, and reach each screw. Show assembly order and removal direction on a labelled exploded view. |
-| ⚙️ “Does the linkage clear it as it turns?” | Inspect relative motion, tool access and interference at identified poses or over the tested range. Capture the critical section or path. |
-| 📄 “Could we fold a tray from sheet instead?” | Review bend radii, reliefs, flange access, holes and weld locations. Inspect the flat pattern and folded corners. |
-| 🧴 “What if this recess is injection-moulded?” | Mark the pull direction and inspect draft, undercuts, wall thickness, ribs, bosses, sink-risk junctions and snap clearances. |
-| 🏭 “What would the cast blank look like?” | Check parting and draft, core support, hot spots and feeding. Mark machining allowance on the surfaces that need finishing. |
-| 📦 “Send the complete machine to a colleague.” | Checkpoint the working assembly, rebuild, collect references with Pack and Go, reopen the relocated package and list resolved components and outstanding warnings. |
-| 🖼️ “I need an editable design review.” | Request PowerPoint or PDF with an overview, before/after views, dimensioned details, sections and assembly arrows. Ask for the change log, check results and file manifest. |
-
-### 🚀 Run it on your project
-
-Install the [skill folder](dfma-cad-expert) in `~/.codex/skills/` and open a new Codex chat. Q&A uses the included notes. For file edits, connect your agent to SolidWorks through COM, MCP or desktop automation. Available checks depend on that connection.
+## 🧰 Explore other design questions
 
 <details>
-<summary>🗂️ Project setup, private references and publishing tools</summary>
+<summary><strong>📐 Machining · 🧩 Assembly · ⚙️ Motion and service</strong></summary>
 
-- [Prepare a case folder](dfma-cad-expert/scripts/prepare_case.py) for originals, working copies, screenshots, reports and handover files.
-- [Index optional local references](dfma-cad-expert/scripts/index_course_pack.py) when a project has its own specifications or rubric. Use verified pages to explain project-specific decisions.
-- [Check public files](dfma-cad-expert/scripts/check_public_payload.py) for likely private paths, identifiers or CAD attachments before sharing a fork.
+- **A square insert has to fit.** Inspect mating corners, datums, tolerances, stock and tool access. Compare clearance changes against the locating faces.
+- **The plate mounts inside a machine.** Inspect components, mates and fasteners. Look for parts to combine, features that locate before tightening and room for a driver. Show installation and removal order in a labelled exploded view.
+- **A linkage passes close to the plate.** Check motion and interference at specified poses or across the tested range. Capture the critical section or insertion path.
 
 </details>
 
-[Skill instructions](dfma-cad-expert/SKILL.md) · [CAD verification guide](dfma-cad-expert/references/cad-evidence.md) · [License](LICENSE)
+<details>
+<summary><strong>📄 Sheet metal · 🧴 Injection moulding · 🏭 Casting</strong></summary>
+
+- **Fold the recess from sheet.** Review bend radii, reliefs, holes, joining and flange access. Compare folded corners with the flat pattern.
+- **Mould the recess.** Review pull direction, draft, undercuts, wall thickness, ribs, bosses, sink risk and snap clearances.
+- **Cast a blank for finish machining.** Check parting, core support, feeding and hot spots. Mark the machining allowance on the surfaces that need finishing.
+
+</details>
+
+<details>
+<summary><strong>📸 Visual reports · 🗂️ Project records · 📦 Assembly delivery</strong></summary>
+
+- **Review a project.** Inspect features, sketches, configurations, bodies and critical interfaces. [Prepare a case folder](dfma-cad-expert/scripts/prepare_case.py), preserve the originals and checkpoint edits.
+- **Explain a change.** Request a PDF or editable PowerPoint with matching views, detail sections, assembly arrows, design trade-offs and measured checks.
+- **Hand over an assembly.** Collect dependencies with Pack and Go, reopen the relocated package, check references and deliver a file manifest, change log and outstanding warnings.
+- **Apply local requirements.** [Index optional private references](dfma-cad-expert/scripts/index_course_pack.py) and cite verified pages in the report. A [public-file checker](dfma-cad-expert/scripts/check_public_payload.py) helps screen material before sharing a fork.
+
+</details>
+
+## Install
+
+Copy the [`dfma-cad-expert` folder](dfma-cad-expert) into `~/.codex/skills/` and open a new Codex chat. Q&A uses the [included manufacturing notes](dfma-cad-expert/references/course-knowledge-base.md). To edit files, give your agent access to SolidWorks through a working COM, MCP or desktop automation connection.
+
+[Example downloads](https://github.com/IAMFanxy13/dfma-cad-expert/releases/tag/pocket-demo-1) · [CAD verification guide](dfma-cad-expert/references/cad-evidence.md) · [MIT license](LICENSE)
