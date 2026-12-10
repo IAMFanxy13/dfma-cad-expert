@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+cases/
+tmp/
+tmp-test/
+private/
+*.sldprt
+*.sldasm
+*.slddrw
+*.step
+*.stp
+*.iges
+*.igs
+*.x_t
+*.zip
