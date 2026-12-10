@@ -74,6 +74,17 @@ This is a **smoke test of the automation contract**, not a claim that one toy bl
 
 ➡️ Full run record: [`examples/solidworks-smoke-test.md`](./examples/solidworks-smoke-test.md)
 
+#### 📸 Real SolidWorks-generated views
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="./assets/examples/solidworks-before.png" alt="SolidWorks before view" width="100%" /><br /><b>🔴 Before · 120 mm blank</b></td>
+<td width="50%" align="center"><img src="./assets/examples/solidworks-after.png" alt="SolidWorks after view" width="100%" /><br /><b>🟢 After · 80 mm blank</b></td>
+</tr>
+</table>
+
+These are exported from the actual SolidWorks run, not generated illustrations. The matching front views are also kept in the repository for evidence review.
+
 ## 🧰 What it knows
 
 The built-in knowledge layer covers the decisions that repeatedly matter in manufacturing and assembly design:
