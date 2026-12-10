@@ -1,0 +1,26 @@
+<svg width="1100" height="320" viewBox="0 0 1100 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="320" rx="24" fill="#F7FBFF" stroke="#D7E8F6" stroke-width="2"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="40" y="48" font-size="22" font-weight="700" fill="#102A43">📍 Locate before fastening</text>
+    <text x="40" y="78" font-size="15" fill="#5B7085">A synthetic example of the evidence chain</text>
+    <line x1="540" y1="34" x2="540" y2="286" stroke="#D7E8F6" stroke-width="2"/>
+    <text x="86" y="120" font-size="16" font-weight="700" fill="#65788B">BEFORE</text>
+    <path d="M82 230H435L478 206H126L82 230Z" fill="#91A7B9" stroke="#334E68" stroke-width="3"/>
+    <rect x="175" y="142" width="185" height="70" rx="6" fill="#C7D5E2" stroke="#334E68" stroke-width="3"/>
+    <path d="M262 212V238" stroke="#C026D3" stroke-width="12" stroke-linecap="round"/>
+    <path d="M262 240L250 226M262 240L274 226" stroke="#C026D3" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="215" cy="177" r="8" fill="#F59E0B"/><circle cx="317" cy="177" r="8" fill="#F59E0B"/>
+    <text x="148" y="270" font-size="15" fill="#52667A">Part can slide before screws clamp it</text>
+    <path d="M475 168H610" stroke="#8EA8BF" stroke-width="5" stroke-linecap="round"/>
+    <path d="M597 154L616 168L597 182" stroke="#8EA8BF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="632" y="120" font-size="16" font-weight="700" fill="#65788B">AFTER</text>
+    <path d="M630 230H983L1026 206H674L630 230Z" fill="#91A7B9" stroke="#334E68" stroke-width="3"/>
+    <path d="M752 230V196H804V230" fill="#F7FBFF" stroke="#059669" stroke-width="4"/>
+    <path d="M695 142H880V212H695V142Z" fill="#C7D5E2" stroke="#334E68" stroke-width="3"/>
+    <path d="M780 212V196" stroke="#059669" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="735" cy="177" r="8" fill="#F59E0B"/><circle cx="840" cy="177" r="8" fill="#F59E0B"/>
+    <text x="677" y="270" font-size="15" fill="#52667A">Lead-in → tongue locates → screws clamp</text>
+    <rect x="900" y="106" width="132" height="30" rx="15" fill="#DCFCE7"/>
+    <text x="966" y="127" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">✅ repeatable seat</text>
+  </g>
+</svg>
