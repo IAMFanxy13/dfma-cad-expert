@@ -18,7 +18,7 @@
 
 </div>
 
-## The idea
+## ✨ The idea
 
 General AI can discuss almost anything. This skill gives it a focused engineering way of thinking for DFMA and CAD work. It carries an original, paraphrased manufacturing knowledge base and turns every recommendation into an evidence chain.
 
@@ -26,18 +26,26 @@ General AI can discuss almost anything. This skill gives it a focused engineerin
 
 You provide the task and the CAD path. You do not need to attach a lecture pack for the skill to work.
 
+<div align="center">
+
+### 💬 Ask&nbsp;&nbsp;→&nbsp;&nbsp;🛠️ Build&nbsp;&nbsp;→&nbsp;&nbsp;✅ Prove&nbsp;&nbsp;→&nbsp;&nbsp;📦 Deliver
+
+</div>
+
 | You give it | It does | You get back |
 | --- | --- | --- |
 | A design brief and a SolidWorks or STEP path | Reads the model, applies the built-in DFMA knowledge, changes an isolated copy, and verifies the stated requirements | An improved CAD package, evidence images, and a report that explains every change |
 
-## Two modes
+## 🧠 Two modes
 
 | Ask for a professional answer | Ask for an engineered deliverable |
 | --- | --- |
 | Explain a defect, fit, process, assembly step, or report decision. | Inspect, optimise, verify, and package a SolidWorks project. |
 | Get a clear distinction between fact, judgement, assumption, and evidence. | Receive a working CAD copy, report, screenshots, checks, and a submission manifest. |
 
-## What it knows
+<img src="./assets/dual-mode.svg" alt="Ask, build, verify, deliver" width="100%" />
+
+## 🧰 What it knows
 
 The built-in knowledge layer covers the decisions that repeatedly matter in manufacturing and assembly design:
 
@@ -49,7 +57,7 @@ The built-in knowledge layer covers the decisions that repeatedly matter in manu
 <tr><td>Assembly and service</td><td>part count, locating before fastening, lead-ins, tool access, one-direction insertion, motion, maintenance</td></tr>
 </table>
 
-## How the CAD mode works
+## 🔄 How the CAD mode works
 
 ```mermaid
 flowchart LR
@@ -65,7 +73,7 @@ flowchart LR
 
 The skill preserves the supplied model, saves checkpoints, serialises CAD operations, reopens the result, and narrows its conclusion to the checks that were actually completed.
 
-## What comes out
+## 📦 What comes out
 
 - Optimised native SolidWorks parts or assemblies in an isolated work folder
 - Pack and Go archive with resolved references
@@ -74,7 +82,7 @@ The skill preserves the supplied model, saves checkpoints, serialises CAD operat
 - Overview, close-up, section, exploded, and path images when the claim needs them
 - Change log, verification record, and final file manifest
 
-## Report language that holds up
+## 📝 Report language that holds up
 
 Every change is explained through four questions:
 
@@ -84,7 +92,7 @@ Every change is explained through four questions:
 
 The skill does not turn a rebuild into a strength claim, a single pose into full-travel clearance, or a STEP round trip into a native feature-tree guarantee.
 
-## Quick start
+## 🚀 Quick start
 
 Install the `dfma-cad-expert` folder into the skills directory used by your Codex setup. Then ask for a review or an implementation using a real CAD path:
 
@@ -100,15 +108,15 @@ Create an isolated case folder when you need one:
 python .\dfma-cad-expert\scripts\prepare_case.py assignment-01 --root .\cases
 ```
 
-## CAD runtime
+## 🖥️ CAD runtime
 
 Question answering works with the skill alone. Actual CAD mutation requires SolidWorks plus a usable COM, MCP, or desktop automation bridge in the target environment. The skill detects that boundary and gives an explicit manual path when automation is unavailable.
 
-## Private course material
+## 🔒 Private course material
 
 The public repository contains original workflow and paraphrased knowledge only. It does not contain instructor slides, assignment PDFs, answer models, private links, student submissions, or CAD files. A personal installation may point `DFMA_COURSE_PACK` to a local course directory for additional evidence. That directory remains outside this repository.
 
-## Repository layout
+## 🗂️ Repository layout
 
 ```text
 dfma-cad-expert/
@@ -129,6 +137,6 @@ Before publishing a fork, run the public-content check:
 python .\dfma-cad-expert\scripts\check_public_payload.py .
 ```
 
-## License
+## 📄 License
 
 MIT for the original workflow and scripts in this repository. Third-party software, course materials, CAD files, and screenshots remain governed by their own licenses and permissions.
