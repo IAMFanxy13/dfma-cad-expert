@@ -45,6 +45,33 @@ You provide the task and the CAD path. You do not need to attach a lecture pack 
 
 <img src="./assets/dual-mode.svg" alt="Ask, build, verify, deliver" width="100%" />
 
+### 🎬 A tiny synthetic example
+
+Imagine a user gives the skill a small assembly and asks, “make this easier to assemble and service.” The skill turns the vague request into visible engineering decisions:
+
+<table>
+<tr>
+<td width="33%" align="center"><img src="./assets/examples/locating-before-fastening.svg" alt="Locating before fastening" width="100%" /><br /><b>📍 Locate before fastening</b></td>
+<td width="33%" align="center"><img src="./assets/examples/nut-keeper-single-side.svg" alt="Single-side nut retention" width="100%" /><br /><b>🔒 Prevent rotation</b></td>
+<td width="33%" align="center"><img src="./assets/examples/service-cover-exit.svg" alt="Service cover exit path" width="100%" /><br /><b>🧰 Show the exit path</b></td>
+</tr>
+</table>
+
+The point is not the specific geometry. The point is the method: **show the original operation, show the changed interface, then show the evidence that the new operation works.**
+
+### 🧪 A real SolidWorks smoke test
+
+The workflow has also been run end-to-end on a small synthetic SolidWorks part. The problem is deliberately classic and obvious: **an oversized blank carries 120 mm of length when the design only needs 80 mm**. The skill edits the native driving dimension, rather than replacing the model with a picture:
+
+| Stage | Native CAD evidence |
+| --- | --- |
+| 🔴 Before | `120 × 80 × 20 mm` block; extra blank length is visible in the isometric view |
+| 🟢 Change | Driving dimension updated from `120 mm` to `80 mm` in the isolated working copy |
+| ✅ Verify | SolidWorks rebuild succeeded; native file saved; non-blank front/top/right/isometric previews generated |
+| 📦 Deliver | STEP exported and re-imported into a new native part; one solid body and `128,000 mm³` volume recovered |
+
+This is a **smoke test of the automation contract**, not a claim that one toy block represents every engineering problem. Real projects still need a brief-specific diagnosis, interface checks, and human review of the evidence.
+
 ## 🧰 What it knows
 
 The built-in knowledge layer covers the decisions that repeatedly matter in manufacturing and assembly design:
@@ -97,7 +124,7 @@ The skill does not turn a rebuild into a strength claim, a single pose into full
 Install the `dfma-cad-expert` folder into the skills directory used by your Codex setup. Then ask for a review or an implementation using a real CAD path:
 
 ```text
-Review D:\\Projects\\pump\\assembly.SLDASM using DFMA principles.
+Review project-folder/assembly.SLDASM using DFMA principles.
 Keep the source untouched. If the change is justified, create a Pack and Go copy,
 optimise the model, verify the relevant interfaces, and return the CAD package and PDF report.
 ```
@@ -126,6 +153,8 @@ dfma-cad-expert/
 │  ├─ references/
 │  └─ scripts/
 ├─ assets/hero.svg
+├─ assets/dual-mode.svg
+├─ assets/examples/
 ├─ README.md
 ├─ LICENSE
 └─ .gitignore
